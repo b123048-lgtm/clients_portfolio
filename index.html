@@ -94,7 +94,9 @@ navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLin
 document.getElementById('year').textContent=new Date().getFullYear();
 const contactLinks=document.getElementById('contactLinks');
 if(CONTACT_EMAIL){const a=document.createElement('a');a.href='mailto:'+CONTACT_EMAIL;a.textContent=CONTACT_EMAIL+' ↗';contactLinks.append(a);}
-if(WHATSAPP_NUMBER){const a=document.createElement('a');a.href='https://wa.me/'+WHATSAPP_NUMBER.replace(/\D/g,'');a.target='_blank';a.rel='noopener noreferrer';a.textContent='Chat on WhatsApp ↗';contactLinks.append(a);}
+const phoneNumber='+91 8260057716';
+{const a=document.createElement('a');a.href='tel:'+phoneNumber.replace(/\s/g,'');a.textContent='Call: '+phoneNumber+' ↗';contactLinks.append(a);}
+if(WHATSAPP_NUMBER){const a=document.createElement('a');a.href='https://wa.me/'+WHATSAPP_NUMBER.replace(/\D/g,'');a.target='_blank';a.rel='noopener noreferrer';a.textContent='WhatsApp: +91 8260057716 ↗';contactLinks.append(a);}
 const form=document.getElementById('enquiryForm');
 form.addEventListener('submit',event=>{event.preventDefault();const status=document.getElementById('formStatus');if(!form.reportValidity())return;if(!CONTACT_EMAIL){status.textContent='Your email app could not be opened automatically. Please email debiprasaddas2026@gmail.com or use the WhatsApp link.';return;}const data=new FormData(form);const body=[...data.entries()].map(([key,value])=>key+': '+value).join('\n');const subject=encodeURIComponent('Website project enquiry — '+(data.get('business')||data.get('name')));const href='mailto:'+CONTACT_EMAIL+'?subject='+subject+'&body='+encodeURIComponent(body);window.location.href=href;status.textContent='Your email app should open with the enquiry prepared. Review it and press Send in your email app.';});
 </script>
