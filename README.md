@@ -15,7 +15,7 @@ No build step or dependencies are required. Open `index.html` in a modern browse
 The portfolio contact details are configured as:
 - Phone: +91 8260057716
 - WhatsApp: +91 8260057716
-- Email: debiprasaddas2026@gmail.com
+- Email: debiprasaddas4949@gmail.com
 
 The enquiry form validates its fields and prepares an email in the visitor's email app. It does not submit enquiries to a server. For direct submissions, replace this with a configured form backend or serverless endpoint and add spam protection.
 
@@ -39,3 +39,9 @@ The introductory package is displayed as starting at ₹1,999, with the budget n
 
 ## Stack
 Semantic HTML, custom CSS and vanilla JavaScript. Google Fonts are loaded remotely; system fallbacks are provided.
+
+
+## Brand and SEO assets
+- ASTRAVA SVG favicon is included at `/favicon.svg`.
+- `robots.txt` allows standard search-engine crawling.
+- The HTML document includes mobile viewport, theme, description, Open Graph and Twitter card metadata.
