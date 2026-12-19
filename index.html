@@ -10,6 +10,8 @@
 <meta property="og:description" content="Designed to impress. Built to perform. Websites, software and digital experiences by ASTRAVA.">
 <meta name="twitter:card" content="summary_large_image">
 <title>ASTRAVA — Digital experiences that move business forward</title>
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="apple-touch-icon" href="./favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -130,7 +132,7 @@ summary:after{color:#caff83}
 </main>
 <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#top"><span class="brand-mark">A</span>ASTRAVA</a><p>Digital experiences that move businesses forward.</p><small>© <span id="year"></span> ASTRAVA. Demonstration portfolio.</small><a href="#top">Back to top ↑</a></div></footer>
 <script>
-const CONTACT_EMAIL = "debiprasaddas2026@gmail.com";
+const CONTACT_EMAIL = "debiprasaddas4949@gmail.com";
 const WHATSAPP_NUMBER = "918260057716";
 const menuBtn=document.getElementById('menuBtn');
 const navLinks=document.getElementById('navLinks');
@@ -143,7 +145,7 @@ const phoneNumber='+91 8260057716';
 {const a=document.createElement('a');a.href='tel:'+phoneNumber.replace(/\s/g,'');a.textContent='Call: '+phoneNumber+' ↗';contactLinks.append(a);}
 if(WHATSAPP_NUMBER){const a=document.createElement('a');a.href='https://wa.me/'+WHATSAPP_NUMBER.replace(/\D/g,'');a.target='_blank';a.rel='noopener noreferrer';a.textContent='WhatsApp: +91 8260057716 ↗';contactLinks.append(a);}
 const form=document.getElementById('enquiryForm');
-form.addEventListener('submit',event=>{event.preventDefault();const status=document.getElementById('formStatus');if(!form.reportValidity())return;if(!CONTACT_EMAIL){status.textContent='Your email app could not be opened automatically. Please email debiprasaddas2026@gmail.com or use the WhatsApp link.';return;}const data=new FormData(form);const body=[...data.entries()].map(([key,value])=>key+': '+value).join('\n');const subject=encodeURIComponent('ASTRAVA project enquiry — '+(data.get('business')||data.get('name')));const href='mailto:'+CONTACT_EMAIL+'?subject='+subject+'&body='+encodeURIComponent(body);window.location.href=href;status.textContent='Your email app should open with the enquiry prepared. Review it and press Send in your email app.';});
+form.addEventListener('submit',event=>{event.preventDefault();const status=document.getElementById('formStatus');if(!form.reportValidity())return;if(!CONTACT_EMAIL){status.textContent='Your email app could not be opened automatically. Please email debiprasaddas4949@gmail.com or use the WhatsApp link.';return;}const data=new FormData(form);const body=[...data.entries()].map(([key,value])=>key+': '+value).join('\n');const subject=encodeURIComponent('ASTRAVA project enquiry — '+(data.get('business')||data.get('name')));const href='mailto:'+CONTACT_EMAIL+'?subject='+subject+'&body='+encodeURIComponent(body);window.location.href=href;status.textContent='Your email app should open with the enquiry prepared. Review it and press Send in your email app.';});
 </script>
 </body>
 </html>
