@@ -5,12 +5,13 @@ A responsive, conversion-focused portfolio for presenting website development se
 ## Run locally
 No build step or dependencies are required. Open `index.html` in a modern browser, or serve the folder with any static web server.
 
-## Configure before publishing
-Open the script near the bottom of `index.html` and set:
-- `CONTACT_EMAIL` to the real email address that should receive enquiries.
-- `WHATSAPP_NUMBER` to a valid international-format number (digits only, including country code).
+## Contact configuration
+The portfolio contact details are configured as:
+- Phone: +91 8260057716
+- WhatsApp: +91 8260057716
+- Email: debiprasaddas2026@gmail.com
 
-The enquiry form validates its fields and prepares an email in the visitor's email app. It does not claim to submit enquiries to a server. For direct submissions, replace this with a configured form backend or serverless endpoint and add spam protection.
+The enquiry form validates its fields and prepares an email in the visitor's email app. It does not submit enquiries to a server. For direct submissions, replace this with a configured form backend or serverless endpoint and add spam protection.
 
 ## Live demo showcase
 
