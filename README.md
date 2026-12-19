@@ -1,6 +1,12 @@
-# Studio North — Business Website Portfolio
+# ASTRAVA — Digital Experiences Portfolio
 
-A responsive, conversion-focused portfolio for presenting website development services to small businesses.
+A responsive portfolio for ASTRAVA, showcasing digital experiences for ambitious businesses.
+
+**Tagline:** Designed to impress. Built to perform.
+
+**Positioning:** We build digital experiences that move businesses forward.
+
+**Services:** Websites · Software · Digital Experiences · AI Solutions
 
 ## Run locally
 No build step or dependencies are required. Open `index.html` in a modern browser, or serve the folder with any static web server.
