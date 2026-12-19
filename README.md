@@ -29,7 +29,7 @@ Preview images are loaded from a screenshot-thumbnail service using the live dep
 
 
 ## Pricing and scope
-The introductory package is displayed as starting at ₹7,999. Confirm the actual inclusions, timeline, revision scope, domain and hosting costs with each prospective customer before accepting a project.
+The introductory package is displayed as starting at ₹1,999, with the budget negotiable depending on the agreed scope and requirements. Confirm the actual inclusions, timeline, revision scope, domain and hosting costs with each prospective customer before accepting a project.
 
 ## Stack
 Semantic HTML, custom CSS and vanilla JavaScript. Google Fonts are loaded remotely; system fallbacks are provided.
